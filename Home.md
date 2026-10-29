@@ -9,9 +9,9 @@ This documentation outlines the design, component interactions, database schema,
 ## Documentation Sections
 
 ### 01. Overview & Vision
-   - Executive summary, problem statement, and core capabilities.
-   - Technology stack breakdown (React, Tailwind, Express, Prisma, MySQL).
-   - Architectural principles & progressive delivery roadmap.
+- Executive summary, problem statement, and core capabilities.
+- Technology stack breakdown (React, Tailwind, Express, Prisma, MySQL).
+- Architectural principles & progressive delivery roadmap.
 
 ### 02. User Personas
    - Detailed user profiles: Data Bettor, Matchday Follower, and Fantasy Strategist.
