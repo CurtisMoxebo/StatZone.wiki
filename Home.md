@@ -8,9 +8,9 @@ This documentation outlines the design, component interactions, database schema,
 
 # Documentation Sections
 
-## Overview & Vision
+## 1. Overview & Vision
 
-- [[[1.1 Project Objectives & Problem Statement](https://github.com/CurtisMoxebo/StatZone/wiki/01.-Overview-&-Vision#11-project-objectives--problem-statement)]]
+- [1.1 Project Objectives & Problem Statement](https://github.com/CurtisMoxebo/StatZone/wiki/01.-Overview-&-Vision#11-project-objectives--problem-statement)
 - [[Technology stack breakdown (React, Tailwind, Express, Prisma, MySQL).]]
 - [[Architectural principles & progressive delivery roadmap.]]
 
