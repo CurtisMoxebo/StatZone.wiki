@@ -22,6 +22,8 @@ This documentation outlines the design, component interactions, database schema,
 
 ## 3. UI Mockups & Wireframes
 
+-
+
 ## 4. System Architecture
 
 - [4.1 Full-Stack Architectural Blueprint](https://github.com/CurtisMoxebo/StatZone/wiki/04.-System-Architecture#41-full-stack-architectural-blueprint)
