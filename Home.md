@@ -6,8 +6,6 @@ This documentation outlines the design, component interactions, database schema,
 
 ---
 
-# Documentation Sections
-
 ## 01. Overview & Vision
 
 - [[Executive summary, problem statement, and core capabilities.]]
