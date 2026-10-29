@@ -6,7 +6,7 @@ This documentation outlines the design, component interactions, database schema,
 
 ---
 
-## Documentation Sections
+# Documentation Sections
 
 ## 01. Overview & Vision
 
