@@ -1,10 +1,9 @@
 # StatZone Documentation Index
 
 Welcome to the technical architecture and design documentation for **StatZone**.
-
 This documentation outlines the design, component interactions, database schema, and predictive modeling for the platform.
 
----
+***
 
 # Documentation Sections
 
@@ -21,9 +20,9 @@ This documentation outlines the design, component interactions, database schema,
 - [2.3 Persona 3: The Fantasy League Strategist (FPL Manager)](https://github.com/CurtisMoxebo/StatZone/wiki/02.-User-Personas#23-persona-3-the-fantasy-league-strategist-fpl-manager)
 - [2.4 User Stories & Feature Mapping Matrix](https://github.com/CurtisMoxebo/StatZone/wiki/02.-User-Personas#24-user-stories--feature-mapping-matrix)
 
-## 03. UI Mockups & Wireframes
+## 3. UI Mockups & Wireframes
 
-## 04. System Architecture
+## 4. System Architecture
 
 - [4.1 Full-Stack Architectural Blueprint](https://github.com/CurtisMoxebo/StatZone/wiki/04.-System-Architecture#41-full-stack-architectural-blueprint)
 - [4.2 Swappable API Provider Pattern (ISoccerDataProvider)](https://github.com/CurtisMoxebo/StatZone/wiki/04.-System-Architecture#42-swappable-api-provider-pattern-isoccerdataprovider)
@@ -31,32 +30,32 @@ This documentation outlines the design, component interactions, database schema,
 - [4.4 Real-Time Live Match Sync Flow](https://github.com/CurtisMoxebo/StatZone/wiki/04.-System-Architecture#44-real-time-live-match-sync-flow)
 - [4.5 Prediction Pipeline Architecture](https://github.com/CurtisMoxebo/StatZone/wiki/04.-System-Architecture#45-prediction-pipeline-architecture)
 
-## 05. Soccer Data Integration
+## 5. Soccer Data Integration
 
 - [5.1 Primary Provider: API-Football (v3) Endpoints](https://github.com/CurtisMoxebo/StatZone/wiki/05.-Soccer-Data-Integration#51-primary-provider-api-football-v3-endpoints)
 - [5.2 Provider Swapping Guide (Adding Future Providers)](https://github.com/CurtisMoxebo/StatZone/wiki/05.-Soccer-Data-Integration#52-provider-swapping-guide-adding-future-providers)
 - [5.3 Offline Mock Provider for Development](https://github.com/CurtisMoxebo/StatZone/wiki/05.-Soccer-Data-Integration#53-offline-mock-provider-for-development)
 
-## 06. Database & Persistence
+## 6. Database & Persistence
 
 - [6.1 Entity-Relationship (ER) Model](https://github.com/CurtisMoxebo/StatZone/wiki/06.-Database-&-Persistence-(MySQL---Prisma)#61-entity-relationship-er-model)
 - [6.2 Prisma Migration Policy & Commands](https://github.com/CurtisMoxebo/StatZone/wiki/06.-Database-&-Persistence-(MySQL---Prisma)#62-prisma-migration-policy--commands)
 - [6.3 Indexing Strategy & Query Optimization](https://github.com/CurtisMoxebo/StatZone/wiki/06.-Database-&-Persistence-(MySQL---Prisma)#63-indexing-strategy--query-optimization)
 
-## 07. Prediction Engine & Analytics
+## 7. Prediction Engine & Analytics
 
 - [7.1 Data Weighting (Last 5 Games, xG, Attack/Defense Power)](https://github.com/CurtisMoxebo/StatZone/wiki/07.-Prediction-Engine-&-Analytics#71-data-weighting-last-5-games-xg-attackdefense-power)
 - [7.2 Bivariate Poisson Distribution Model](https://github.com/CurtisMoxebo/StatZone/wiki/07.-Prediction-Engine-&-Analytics#72-bivariate-poisson-distribution-model)
 - [7.3 Win/Draw/Loss & Both Teams to Score (BTTS) Formulas](https://github.com/CurtisMoxebo/StatZone/wiki/07.-Prediction-Engine-&-Analytics#73-windrawloss--both-teams-to-score-btts-formulas)
 - [7.4 Over/Under & Team Minimum Total Goals Thresholds](https://github.com/CurtisMoxebo/StatZone/wiki/07.-Prediction-Engine-&-Analytics#74-overunder--team-minimum-total-goals-thresholds)
 
-## 08. Backend API Reference
+## 8. Backend API Reference
 
 - [8.1 Express Router Specifications & DTOs](https://github.com/CurtisMoxebo/StatZone/wiki/08.-Backend-API-Reference#81-express-router-specifications--dtos)
 - [8.2 Endpoint Documentation (Fixtures, Live, Predictions)](https://github.com/CurtisMoxebo/StatZone/wiki/08.-Backend-API-Reference#82-endpoint-documentation-fixtures-live-predictions)
 - [8.3 Error Handling & Status Codes](https://github.com/CurtisMoxebo/StatZone/wiki/08.-Backend-API-Reference#83-error-handling--status-codes)
 
-## 09. Project Wiki: Frontend Architecture
+## 9. Project Wiki: Frontend Architecture
 
 - [9.1 React Component Hierarchy & Directory Tree](https://github.com/CurtisMoxebo/StatZone/wiki/09.-Frontend-Architecture#91-react-component-hierarchy--directory-tree)
 - [9.2 Client Timezone & Local Date Handling](https://github.com/CurtisMoxebo/StatZone/wiki/09.-Frontend-Architecture#92-client-timezone--local-date-handling)
